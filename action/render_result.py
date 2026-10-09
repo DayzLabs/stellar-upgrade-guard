@@ -5,6 +5,8 @@ import re
 import sys
 
 
+import utils.transport
+import utils.session
 def sanitize(text):
     text = re.sub(r"(?i)(authorization:\s*)\S+", r"\1<redacted>", text)
     text = re.sub(r"(?i)(api[-_]?key=)[^&\s]+", r"\1<redacted>", text)
